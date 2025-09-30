@@ -1,0 +1,40 @@
+.sman8-image img {
+    width: 100%;
+    height: 80%;
+}
+
+.sejarah{
+    color: black;
+    margin-top: 16px;
+}
+
+.card-body p {
+    margin-top: 16px;
+    font-size: 120%;
+}
+
+.m-0{
+    position: relative;
+    left: 42%;
+}
+
+.bg-gradient-primary {
+    background-color: #1cc88a;
+    background-image: linear-gradient(180deg,#1cc88a 10%,#1cc88a 100%);
+    background-size: cover;
+}
+
+.identitas p {
+    margin-top: 10px;
+    padding-left: 16px;
+}
+
+.sidebar .nav-item .collapse .collapse-inner .collapse-item, .sidebar .nav-item .collapsing .collapse-inner .collapse-item a {
+    padding: 0.5rem 1rem;
+    margin: 0 0.5rem;
+    display: block;
+    color: red;
+    text-decoration: none;
+    border-radius: 0.35rem;
+    white-space: nowrap;
+}
